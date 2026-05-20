@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Duplicate theme file — main styles live in app/globals.css */
+:root {
+  --primary: #0f766e;
+  --primary-dark: #115e59;
+  --primary-darker: #134e4a;
+  --primary-deepest: #042f2e;
+  --primary-light: #ccfbf1;
+  --primary-muted: #f0fdfa;
+}
